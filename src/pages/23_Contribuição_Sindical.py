@@ -33,26 +33,22 @@ Antes de enviar, confira se aparecem:
 - O valor descontado.
 """)
 
-st.markdown(
-    '<div class="image-placeholder">[IMAGEM 1: exemplo de holerite indicando onde localizar o desconto da contribuição sindical]</div>',
-    unsafe_allow_html=True
-)
-
-st.subheader("Opção 2: CTPS física")
+st.subheader("Opção 2: CTPS")
 st.write(
     "Também pode ser apresentada a página da CTPS física que contenha a anotação "
     "referente à contribuição sindical."
 )
 
-st.markdown(
-    '<div class="image-placeholder">[IMAGEM 2: exemplo da página da CTPS física com anotação de contribuição sindical]</div>',
-    unsafe_allow_html=True
+# NÃO POSSUI DESCONTO
+
+st.markdown("#### Não consta desconto de contribuição sindical?")
+
+st.write(
+    "Caso não conste nenhum desconto de contribuição sindical em seus registros, "
+    "envie um **comprovante que demonstre a ausência dessa informação**."
 )
 
-st.warning(
-    "Não envie páginas da CTPS ou holerites que não apresentem o registro do desconto. "
-    "A informação precisa estar visível no documento."
+st.info(
+    "O documento enviado deve permitir verificar que não há registro "
+    "de desconto de contribuição sindical."
 )
-
-st.divider()
-st.info("Antes de enviar, confira se todas as informações estão legíveis e se a imagem não está cortada.")

@@ -29,17 +29,6 @@ st.markdown("""
     margin-bottom: 1.5rem;
 }
 
-.image-placeholder {
-    background-color: #F3F6FD;
-    border: 1px dashed #000097;
-    border-radius: 10px;
-    color: #333333;
-    padding: 1.2rem;
-    margin-top: 1rem;
-    margin-bottom: 1.5rem;
-    text-align: center;
-}
-
 @media (max-width: 600px) {
     .block-container {
         padding-top: 1.2rem;
@@ -77,7 +66,7 @@ st.markdown(
 # INTRODUÇÃO
 
 st.write(
-    "Apresente imagens dos certificados dos **cursos profissionalizantes** "
+    "Apresente os certificados dos **cursos profissionalizantes** "
     "que você possui."
 )
 
@@ -87,94 +76,49 @@ st.write(
 st.markdown("### O que conferir antes do envio:")
 
 st.markdown("""
-- O certificado deve apresentar seu nome completo;
-- O nome do curso deve estar visível;
-- A instituição responsável deve estar identificada;
-- A carga horária deve aparecer, quando informada no certificado;
-- A data de conclusão deve estar legível;
-- A imagem deve apresentar o certificado completo;
-- Nenhuma informação deve estar cortada.
+- Seu **nome** deve estar visível;
+- O **nome do curso** deve estar identificado;
+- A **instituição responsável** deve aparecer no certificado;
+- A **data de conclusão** deve estar legível;
+- A **carga horária** deve estar visível, quando disponível;
+- O certificado deve estar **completo e legível**, sem informações cortadas.
 """)
 
 
-# EXEMPLOS DE CURSOS
+# EXEMPLOS
 
 st.markdown("#### Exemplos de cursos profissionalizantes")
 
 st.write(
-    "Podem ser apresentados certificados relacionados à sua formação "
-    "ou experiência profissional, como:"
+    "Podem ser apresentados, por exemplo:"
 )
 
 st.markdown("""
-- Cursos de qualificação profissional;
-- Cursos técnicos ou operacionais;
-- Cursos de mecânica, elétrica, manutenção ou produção;
-- Cursos de soldagem ou inspeção;
-- Cursos de segurança e qualidade;
-- Cursos administrativos ou de informática;
-- Outras capacitações relevantes para sua atuação profissional.
+- **Cursos de qualificação profissional**;
+- **Cursos técnicos ou operacionais**;
+- Cursos de **mecânica, elétrica, manutenção ou produção**;
+- Cursos de **soldagem ou inspeção**;
+- Cursos de **segurança e qualidade**;
+- Cursos **administrativos ou de informática**;
+- Outras capacitações relacionadas à sua formação ou experiência profissional.
 """)
-
-st.markdown(
-    """
-    <div class="image-placeholder">
-        IMAGEM DE REFERÊNCIA<br>
-        Inserir aqui um exemplo de certificado de curso profissionalizante,
-        sem dados pessoais reais.
-    </div>
-    """,
-    unsafe_allow_html=True
-)
 
 
 # MAIS DE UM CERTIFICADO
 
-st.subheader("Possui mais de um certificado?")
+st.markdown("#### Possui mais de um certificado?")
 
 st.write(
-    "Se você possuir mais de um curso profissionalizante, envie uma "
-    "imagem para cada certificado."
-)
-
-st.info(
-    "Antes do envio, organize as imagens e confira se todos os "
-    "certificados estão completos e legíveis."
+    "Se você possui mais de um curso profissionalizante, envie os "
+    "**certificados correspondentes** no campo solicitado."
 )
 
 
-# NÃO POSSUI CURSOS
+# NÃO POSSUI
 
-st.subheader("Não possui cursos profissionalizantes?")
+st.markdown("#### Não possui cursos profissionalizantes?")
 
-st.write(
-    "Não envie um documento que não corresponda ao campo apenas para "
-    "concluir a pendência."
-)
-
-st.warning(
-    "Caso o campo apareça como obrigatório e você não possua cursos "
-    "profissionalizantes, entre em contato com o profissional de RH "
-    "responsável pelo seu processo."
-)
-
-
-# CONFERÊNCIA FINAL
-
-st.subheader("Confira antes de finalizar")
-
-st.markdown("""
-Confirme se cada certificado apresenta:
-
-- Seu nome completo;
-- Nome do curso;
-- Nome da instituição;
-- Data de conclusão;
-- Carga horária, quando disponível;
-- Assinatura, validação ou código de autenticidade, quando aplicável.
-""")
-
-st.warning(
-    "Não envie somente uma lista com os nomes dos cursos. "
-    "Anexe a imagem dos certificados ou comprovantes correspondentes."
+st.error(
+    "**Não faça o upload de outro documento apenas para concluir a pendência.** "
+    "Aguarde a orientação da equipe de RH."
 )

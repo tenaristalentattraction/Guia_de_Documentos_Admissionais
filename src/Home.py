@@ -1,6 +1,7 @@
 from pathlib import Path
 import tomllib
 import streamlit as st
+import streamlit.components.v1 as components
 
 # ==================================================
 # CONFIG
@@ -20,6 +21,7 @@ BASE_DIR = Path(__file__).parent
 logo_path = BASE_DIR / assets["logo"]
 hero_path = BASE_DIR / assets["hero"]
 
+
 # ==================================================
 # STREAMLIT
 # ==================================================
@@ -29,6 +31,7 @@ st.set_page_config(
     page_icon="📄",
     layout="wide"
 )
+
 
 # ==================================================
 # CSS
@@ -84,18 +87,25 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
+
 # ==================================================
 # HERO
 # ==================================================
 
-st.markdown('<div class="hero-banner">', unsafe_allow_html=True)
+st.markdown(
+    '<div class="hero-banner">',
+    unsafe_allow_html=True
+)
 
 st.image(
     str(hero_path),
     use_container_width=True
 )
 
-st.markdown('</div>', unsafe_allow_html=True)
+st.markdown(
+    '</div>',
+    unsafe_allow_html=True
+)
 
 st.markdown(
     """
@@ -118,6 +128,11 @@ st.markdown(
     unsafe_allow_html=True
 )
 
+
+# ==================================================
+# BOAS-VINDAS
+# ==================================================
+
 st.markdown(
     """
     Bem-vindo(a)!
@@ -128,14 +143,59 @@ st.markdown(
 )
 
 # ==================================================
-# PESQUISA (FUTURA)
+# VÍDEO DE ORIENTAÇÃO
+# ==================================================
+
+st.markdown("### Antes de começar")
+
+st.write(
+    "Assista ao vídeo de orientação antes de iniciar o envio "
+    "dos seus documentos."
+)
+
+components.html(
+    """
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+
+        iframe {
+            display: block;
+            width: 100%;
+            height: 315px;
+            border: 0;
+            border-radius: 12px;
+            margin: 0;
+            padding: 0;
+        }
+    </style>
+
+    <iframe
+        src="https://www.youtube.com/embed/KDmGJcNE1SQ?si=ihUxzU-xiUNWXnxl"
+        title="YouTube video player"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+    </iframe>
+    """,
+    height=325,
+    scrolling=False
+)
+
+st.divider()
+
+#==================================================
+# PESQUISA DE DOCUMENTOS
 # ==================================================
 
 documentos = {
     "Carteira de Identidade": "pages/01_Carteira_de_Identidade.py",
     "Cartão SUS": "pages/02_Cartão_SUS.py",
     "Certidão de Nascimento": "pages/03_Certidão_de_Nascimento.py",
-    "Diploma ou Comprovante de Matrícula": "pages/04_Diploma_ou_Comprovante_de_Matrícula.py",
+    "Diploma ou Declaração de Matrícula": "pages/04_Diploma_ou_Declaração_de_Matrícula.py",
     "CNIS": "pages/05_CNIS.py",
     "CNH": "pages/06_CNH.py",
     "PIS": "pages/07_PIS.py",
@@ -171,17 +231,19 @@ documento_escolhido = st.selectbox(
 
 if documento_escolhido:
     st.switch_page(documentos[documento_escolhido])
+
 st.info(
     """
     🔍 Procurando um documento específico?
 
     Utilize o campo de pesquisa acima para localizar rapidamente um documento
-    ou navegue pelas categorias no menu lateral para visualizar todas as orientações
-    disponíveis.
+    ou navegue pelas categorias no menu lateral para visualizar todas as
+    orientações disponíveis.
     """
 )
 
 st.divider()
+
 
 # ==================================================
 # ORIENTAÇÕES GERAIS
@@ -209,6 +271,7 @@ st.markdown("""
 
 st.divider()
 
+
 # ==================================================
 # FAQ
 # ==================================================
@@ -217,7 +280,8 @@ st.header("Precisa de ajuda?")
 
 with st.expander("Não possuo CNH. O que devo fazer?"):
     st.write(
-        "Entre em contato com a equipe de RH para avaliação da exigência do documento para sua vaga."
+        "Entre em contato com a equipe de RH para avaliação da "
+        "exigência do documento para sua vaga."
     )
 
 with st.expander("Não possuo cursos extracurriculares."):
@@ -227,7 +291,8 @@ with st.expander("Não possuo cursos extracurriculares."):
 
 with st.expander("Nunca trabalhei. Como apresento PIS ou CNIS?"):
     st.write(
-        "Consulte o tutorial do documento correspondente para verificar as orientações para primeiro emprego."
+        "Consulte o tutorial do documento correspondente para verificar "
+        "as orientações para primeiro emprego."
     )
 
 with st.expander("Não encontrei informações vinculadas ao meu CPF."):
@@ -242,5 +307,5 @@ with st.expander("Não encontrei informações vinculadas ao meu CPF."):
 
 with st.expander("Estou com dúvidas sobre uma pendência específica."):
     st.write(
-        f"Entre em contato com a nossa Equipe de Atração de Talentos via WhatsApp."
+        "Entre em contato com a nossa Equipe de Atração de Talentos via WhatsApp."
     )

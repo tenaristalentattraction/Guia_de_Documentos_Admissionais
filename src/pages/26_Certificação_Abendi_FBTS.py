@@ -1,12 +1,10 @@
 import streamlit as st
 
-
 st.set_page_config(
     page_title="Certificação ABENDI / FBTS",
     page_icon="📜",
     layout="wide"
 )
-
 
 st.markdown("""
 <style>
@@ -27,17 +25,6 @@ st.markdown("""
     color: #666666;
     font-size: 1.05rem;
     margin-bottom: 1.5rem;
-}
-
-.image-placeholder {
-    background-color: #F3F6FD;
-    border: 1px dashed #000097;
-    border-radius: 10px;
-    color: #333333;
-    padding: 1.2rem;
-    margin-top: 1rem;
-    margin-bottom: 1.5rem;
-    text-align: center;
 }
 
 @media (max-width: 600px) {
@@ -77,99 +64,60 @@ st.markdown(
 # INTRODUÇÃO
 
 st.write(
-    "Este campo é destinado ao envio de certificações profissionais "
-    "emitidas ou reconhecidas pela **ABENDI** ou pela **FBTS**, quando "
-    "aplicáveis à função para a qual você está sendo contratado(a)."
-)
-
-st.info(
-    "Essas certificações são normalmente relacionadas a atividades "
-    "técnicas de inspeção, soldagem e Ensaios Não Destrutivos (END)."
+    "Caso este documento seja solicitado no seu processo, envie a "
+    "**certificação ABENDI ou FBTS correspondente à sua qualificação profissional**."
 )
 
 
-# O QUE ENVIAR
+# CHECKLIST
 
-st.markdown("### O que enviar:")
+st.markdown("### O que conferir antes do envio:")
 
 st.markdown("""
-- Imagem do certificado correspondente à qualificação informada;
-- Frente e verso, caso existam informações nos dois lados;
-- Documento completo, sem cortes;
-- Certificação dentro do prazo de validade, quando houver;
-- Imagem na qual seja possível identificar o nome do profissional,
-  o tipo de certificação e a entidade emissora.
+- Seu **nome** deve estar visível;
+- O **tipo de certificação** deve estar identificado;
+- Confira o **nível da qualificação**, quando aplicável;
+- O **número de registro ou certificação** deve estar legível, quando houver;
+- A **data de emissão** deve estar visível;
+- Confira a **validade da certificação**, quando houver;
+- O documento deve estar **completo e legível**, sem informações cortadas.
 """)
 
 
-# EXEMPLOS DE CERTIFICAÇÕES
+# EXEMPLOS
 
-st.markdown("#### Exemplos de certificações relacionadas")
+st.markdown("#### Exemplos de certificações")
 
 st.write(
-    "Dependendo da atividade e dos requisitos da vaga, o campo pode "
-    "abranger certificações relacionadas a:"
+    "Dependendo da atividade e dos requisitos da vaga, podem ser solicitadas "
+    "certificações relacionadas a:"
 )
 
 st.markdown("""
-- Ensaios Não Destrutivos (END);
-- Partículas Magnéticas;
-- Líquido Penetrante;
-- Ultrassom;
-- Ensaio Visual;
-- Radiografia;
-- Inspetor de Soldagem;
-- Inspetor de Dutos;
-- Outras qualificações técnicas emitidas pela ABENDI ou FBTS.
+- **Ensaios Não Destrutivos (END)**;
+- **Partículas Magnéticas**;
+- **Líquido Penetrante**;
+- **Ultrassom**;
+- **Ensaio Visual**;
+- **Radiografia**;
+- **Inspetor de Soldagem**;
+- **Inspetor de Dutos**;
+- Outras qualificações técnicas relacionadas à **ABENDI** ou **FBTS**.
 """)
 
-st.markdown(
-    """
-    <div class="image-placeholder">
-        IMAGEM DE REFERÊNCIA<br>
-        Inserir aqui um exemplo ilustrativo de certificado ABENDI ou FBTS,
-        sem dados pessoais reais.
-    </div>
-    """,
-    unsafe_allow_html=True
-)
 
+# NÃO POSSUI
 
-# NÃO POSSUI CERTIFICAÇÃO
-
-st.subheader("Não possui certificação ABENDI ou FBTS?")
+st.markdown("#### Não possui certificação ABENDI ou FBTS?")
 
 st.write(
-    "Este tipo de certificação é aplicável apenas a determinadas funções. "
-    "Se o campo aparecer em seu perfil e você não possuir a certificação, "
-    "não envie um certificado de curso diferente apenas para preencher "
-    "a pendência."
+    "Essas certificações são aplicáveis apenas a determinadas funções. "
+    "Caso o campo apareça no seu processo e você não possua a certificação, "
+    "entre em contato com a **equipe de RH** para verificar a exigência."
 )
 
 st.warning(
-    "Entre em contato com o profissional de RH responsável pelo seu "
-    "processo para confirmar se a certificação é exigida para a vaga."
-)
-
-
-# CONFERÊNCIA FINAL
-
-st.subheader("Confira antes de finalizar")
-
-st.markdown("""
-Confirme se o certificado apresenta:
-
-- Seu nome completo;
-- Nome ou tipo da certificação;
-- Nível da qualificação, quando aplicável;
-- Nome ou identificação da ABENDI ou FBTS;
-- Número de registro ou certificação, quando houver;
-- Data de emissão;
-- Data de validade, quando houver.
-""")
-
-st.warning(
-    "Não envie certificados sem relação com o campo. Certificados de "
-    "outros cursos devem ser anexados em Cursos Profissionalizantes ou "
-    "Cursos Extracurriculares, conforme a solicitação exibida no Lugarh."
+    "Não envie um certificado de outro curso apenas para preencher este campo. "
+    "Certificados de outras formações devem ser enviados no campo correspondente "
+    "do Lugarh."
 )

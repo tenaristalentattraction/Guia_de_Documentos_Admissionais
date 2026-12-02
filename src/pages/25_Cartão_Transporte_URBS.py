@@ -1,12 +1,10 @@
 import streamlit as st
 
-
 st.set_page_config(
     page_title="Cartão Transporte URBS",
     page_icon="🚌",
     layout="wide"
 )
-
 
 st.markdown("""
 <style>
@@ -27,17 +25,6 @@ st.markdown("""
     color: #666666;
     font-size: 1.05rem;
     margin-bottom: 1.5rem;
-}
-
-.image-placeholder {
-    background-color: #F3F6FD;
-    border: 1px dashed #000097;
-    border-radius: 10px;
-    color: #333333;
-    padding: 1.2rem;
-    margin-top: 1rem;
-    margin-bottom: 1.5rem;
-    text-align: center;
 }
 
 @media (max-width: 600px) {
@@ -68,7 +55,7 @@ st.markdown(
 
 st.markdown(
     '<div class="lugarh-subtitle">'
-    'Orientações para o envio do cartão de transporte público'
+    'Orientações para o envio do cartão de transporte'
     '</div>',
     unsafe_allow_html=True
 )
@@ -77,7 +64,8 @@ st.markdown(
 # INTRODUÇÃO
 
 st.write(
-    "Apresente uma imagem do seu **cartão de transporte público URBS**."
+    "Apresente uma imagem do seu **Cartão Transporte** utilizado "
+    "para o transporte público."
 )
 
 
@@ -86,58 +74,23 @@ st.write(
 st.markdown("### O que conferir antes do envio:")
 
 st.markdown("""
-- O cartão deve aparecer por completo na imagem;
-- A imagem deve estar nítida e legível;
+- O cartão deve aparecer **completo** na imagem;
+- As informações do cartão devem estar **nítidas e legíveis**;
 - Nenhuma parte do cartão deve estar cortada;
 - Evite reflexos, sombras ou objetos cobrindo o cartão;
-- Confira se a imagem corresponde ao cartão utilizado por você.
+- Confira se o cartão enviado está **em sua titularidade**.
 """)
-
 
 # COMO ENVIAR
 
-st.markdown("#### Como fotografar o cartão")
+st.markdown("#### Como enviar")
 
 st.write(
-    "Posicione o cartão sobre uma superfície plana, em um local bem "
-    "iluminado, e fotografe de forma que toda a parte frontal fique visível."
-)
-
-st.markdown(
-    """
-    <div class="image-placeholder">
-        IMAGEM DE REFERÊNCIA<br>
-        Inserir aqui um exemplo de cartão Transporte URBS fotografado
-        completamente, sem cortes e com boa iluminação.
-    </div>
-    """,
-    unsafe_allow_html=True
-)
-
-
-# SITUAÇÕES QUE DEVEM SER EVITADAS
-
-st.subheader("Evite enviar")
-
-st.markdown("""
-- Foto do cartão parcialmente cortado;
-- Imagem desfocada ou escura;
-- Foto com reflexo que impeça a visualização;
-- Imagem de outro cartão ou de cartão pertencente a outra pessoa;
-- Somente o número do cartão digitado ou escrito em um papel.
-""")
-
-
-# CONFERÊNCIA FINAL
-
-st.subheader("Confira antes de finalizar")
-
-st.write(
-    "Antes de concluir o envio no Lugarh, abra a imagem e confirme se "
-    "o cartão está completo e se as informações estão visíveis."
+    "Fotografe o cartão em um local bem iluminado e envie a imagem "
+    "completa no Lugarh."
 )
 
 st.warning(
-    "Envie a imagem do cartão de transporte utilizado por você. "
-    "Não envie somente o número do cartão ou informações escritas à mão."
+    "Envie a **imagem do cartão**. Não envie apenas o número do cartão "
+    "digitado ou informações escritas à mão."
 )
