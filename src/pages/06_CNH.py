@@ -1,46 +1,174 @@
 import streamlit as st
 
-st.set_page_config(page_title='CNH', page_icon="📄", layout="wide")
+st.set_page_config(
+    page_title="CNH",
+    page_icon="📄",
+    layout="wide"
+)
 
 st.markdown("""
 <style>
-.block-container { max-width: 1050px; padding-top: 2rem; padding-bottom: 3rem; }
-.lugarh-title { color: #000097; font-size: 2.1rem; font-weight: 750; margin-bottom: .25rem; }
-.lugarh-subtitle { color: #666666; font-size: 1.05rem; margin-bottom: 1.5rem; }
-.image-placeholder { border: 2px dashed #9aa4b2; border-radius: 10px; padding: 22px; text-align: center; color: #59636e; background: #f6f8fa; margin: 12px 0 20px 0; }
+.block-container {
+    max-width: 1050px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+.lugarh-title {
+    color: #000097;
+    font-size: 2.3rem;
+    font-weight: 750;
+    margin-bottom: .25rem;
+}
+
+.lugarh-subtitle {
+    color: #666666;
+    font-size: 1.05rem;
+    margin-bottom: 1.5rem;
+}
+
+@media (max-width: 600px) {
+    .block-container {
+        padding-top: 1.2rem;
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .lugarh-title {
+        font-size: 1.8rem;
+    }
+
+    .lugarh-subtitle {
+        font-size: 1rem;
+    }
+}
 </style>
 """, unsafe_allow_html=True)
 
-st.markdown('<div class="lugarh-title">CNH</div>', unsafe_allow_html=True)
-st.markdown('<div class="lugarh-subtitle">Orientações para obtenção e envio do documento</div>', unsafe_allow_html=True)
 
-st.write("Apresente uma foto legível da sua Carteira Nacional de Habilitação. Você pode utilizar a versão física ou a versão digital disponível no aplicativo Carteira Digital de Trânsito.")
+# TÍTULO
 
-st.subheader("Envio da CNH física")
+st.markdown(
+    '<div class="lugarh-title">CNH</div>',
+    unsafe_allow_html=True
+)
+
+st.markdown(
+    '<div class="lugarh-subtitle">'
+    'Orientações para o envio do documento'
+    '</div>',
+    unsafe_allow_html=True
+)
+
+
+# INTRODUÇÃO
+
+st.write(
+    "Apresente sua **Carteira Nacional de Habilitação (CNH)**. "
+    "Você pode utilizar a versão física ou digital do documento."
+)
+
+
+# CHECKLIST
+
+st.markdown("### O que conferir antes do envio:")
+
 st.markdown("""
-- Fotografe a frente e o verso do documento, quando aplicável;
-- Garanta que seu nome, número do documento, categoria e validade estejam legíveis;
-- Evite reflexos, sombras e partes cortadas;
-- Verifique se a imagem está nítida antes de enviar.
+- Todos os dados devem estar **legíveis**;
+- A imagem não deve apresentar reflexos ou sombras;
+- Nenhuma informação ou parte do documento deve estar cortada;
+- Confira se o documento enviado corresponde à sua CNH.
 """)
 
-st.markdown('<div class="image-placeholder">[IMAGEM 1: exemplo de foto legível da CNH física]</div>', unsafe_allow_html=True)
 
-st.subheader("Como acessar a CNH Digital")
-st.markdown("""
-1. Baixe o aplicativo **Carteira Digital de Trânsito**.
-2. Entre com sua conta **gov.br**.
-3. Conclua as etapas de cadastro e validação solicitadas pelo aplicativo.
-4. Acesse a área de documentos.
-5. Abra sua CNH Digital.
-6. Tire um print da tela com os dados do documento para enviar no Lugarh.
+# CNH FÍSICA
+
+st.markdown("#### CNH física")
+
+st.write(
+    "Se você possui a CNH física, utilize este modelo como referência:"
+)
+
+st.image(
+    "src/assets/tutoriais/cnh_01.png",
+    use_container_width=True
+)
+
+
+# CNH DIGITAL
+
+st.markdown("#### CNH Digital")
+
+st.write(
+    "Você também pode apresentar a versão digital disponível no aplicativo "
+    "**Carteira Digital de Trânsito (CDT)**."
+)
+
+with st.expander("📱 Orientações para acessar a CNH Digital"):
+
+    st.markdown("""
+**1.** Acesse o aplicativo **Carteira Digital de Trânsito (CDT)** e entre
+com sua conta **gov.br**.
 """)
 
-st.markdown('<div class="image-placeholder">[IMAGEM 2: tela inicial do aplicativo Carteira Digital de Trânsito]</div>', unsafe_allow_html=True)
-st.markdown('<div class="image-placeholder">[IMAGEM 3: área de documentos com acesso à CNH Digital]</div>', unsafe_allow_html=True)
-st.markdown('<div class="image-placeholder">[IMAGEM 4: tela da CNH Digital com os dados do documento]</div>', unsafe_allow_html=True)
+    st.markdown("""
+**2.** Na tela inicial, selecione a opção **Condutor**.
+""")
 
-st.warning("Caso você não possua habilitação, informe seu contato no RH. A exigência será analisada de acordo com a vaga e, quando não for obrigatória, a cobrança poderá ser retirada do sistema.")
+    st.image(
+        "src/assets/tutoriais/cnh_02.png",
+        width=350
+    )
 
-st.divider()
-st.info("Antes de enviar, confira se todas as informações estão legíveis e se a imagem não está cortada.")
+    st.markdown("""
+**3.** Em seguida, selecione **CNH** para acessar sua Carteira Nacional
+de Habilitação digital.
+""")
+
+    st.image(
+        "src/assets/tutoriais/cnh_03.png",
+        width=350
+    )
+
+    st.markdown("""
+**4.** Com a CNH Digital aberta, tire um print em que as informações
+do documento estejam **completas e legíveis**.
+""")
+
+
+# CONFERÊNCIA DOS DADOS PREENCHIDOS
+
+st.subheader("Confira também os dados preenchidos no Lugarh")
+
+st.write(
+    "Além de anexar a imagem, alguns dados da CNH precisam ser preenchidos. "
+    "Antes de finalizar, compare as informações digitadas com as que aparecem "
+    "no documento."
+)
+
+st.markdown("""
+Confira:
+
+- **Nº de Registro**;
+- **Categoria**;
+- **Validade**;
+- **1ª Habilitação**;
+- **Data de Emissão**;
+- **Órgão Emissor**;
+- **UF**.
+""")
+
+st.warning(
+    "Os dados preenchidos no Lugarh devem corresponder às informações "
+    "da CNH anexada. Revise tudo antes de finalizar o envio."
+)
+
+
+# NÃO POSSUI CNH
+
+st.markdown("#### Não possui CNH?")
+
+st.write(
+    "Informe à **equipe de RH**. "
+    "Caso não seja obrigatório no seu processo, a solicitação será retirada do sistema."
+)

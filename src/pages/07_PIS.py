@@ -16,7 +16,7 @@ st.markdown("""
 
 .lugarh-title {
     color: #000097;
-    font-size: 2.1rem;
+    font-size: 2.3rem;
     font-weight: 750;
     margin-bottom: .25rem;
 }
@@ -27,17 +27,35 @@ st.markdown("""
     margin-bottom: 1.5rem;
 }
 
-.image-placeholder {
-    border: 2px dashed #9aa4b2;
-    border-radius: 10px;
-    padding: 22px;
-    text-align: center;
-    color: #59636e;
-    background: #f6f8fa;
-    margin: 12px 0 20px 0;
+[data-testid="stPageLink"] a {
+    font-size: 1.1rem !important;
+    font-weight: 600 !important;
+    padding: 10px 14px !important;
+    border: 1px solid #dbe2f0 !important;
+    border-radius: 10px !important;
+    background-color: #f3f6fd !important;
+}
+
+@media (max-width: 600px) {
+    .block-container {
+        padding-top: 1.2rem;
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .lugarh-title {
+        font-size: 1.8rem;
+    }
+
+    .lugarh-subtitle {
+        font-size: 1rem;
+    }
 }
 </style>
 """, unsafe_allow_html=True)
+
+
+# TÍTULO
 
 st.markdown(
     '<div class="lugarh-title">PIS</div>',
@@ -46,88 +64,85 @@ st.markdown(
 
 st.markdown(
     '<div class="lugarh-subtitle">'
-    'Orientações para consulta e envio do número do PIS'
+    'Orientações para localizar e informar o número do PIS'
     '</div>',
     unsafe_allow_html=True
 )
 
+
+# INTRODUÇÃO
+
 st.write(
-    "O número do PIS pode ser consultado pelo aplicativo Meu INSS. "
-    "Caso você já possua um número cadastrado, apresente essa informação "
-    "no Lugarh. Se ainda não houver PIS vinculado ao seu CPF, também será "
-    "necessário apresentar a tela que comprova essa situação."
+    "Para a admissão, será necessário **anexar um comprovante** e também "
+    "**informar o número do PIS** no formulário do Lugarh."
 )
 
-st.subheader("Como consultar o PIS")
+
+# CHECKLIST
+
+st.markdown("### O que conferir antes do envio:")
 
 st.markdown("""
-1. Baixe o aplicativo **Meu INSS** no seu celular.
-2. Acesse o aplicativo utilizando sua conta **gov.br** e informe seu CPF.
-3. Após entrar, consulte seus dados cadastrais e verifique se existe um número de **PIS** vinculado ao seu CPF.
-4. Se houver um número cadastrado, tire um print da tela em que a informação aparece e apresente no **Lugarh**.
-5. Se não houver PIS cadastrado para o seu CPF, o aplicativo informará que não há registro disponível. Nesse caso, tire um print dessa mensagem e apresente-o no **Lugarh**.
+- Seu nome e o número de identificação devem estar legíveis no comprovante;
+- Confira se o número informado no formulário é o mesmo apresentado no documento.
 """)
 
-st.markdown(
-    '<div class="image-placeholder">'
-    '[IMAGEM 1: tela de acesso ao aplicativo Meu INSS]'
-    '</div>',
-    unsafe_allow_html=True
-)
 
-st.markdown(
-    '<div class="image-placeholder">'
-    '[IMAGEM 2: tela do Meu INSS mostrando o número do PIS cadastrado]'
-    '</div>',
-    unsafe_allow_html=True
-)
+# ONDE ENCONTRAR
 
-st.markdown(
-    '<div class="image-placeholder">'
-    '[IMAGEM 3: tela do Meu INSS informando que não há PIS cadastrado para o CPF]'
-    '</div>',
-    unsafe_allow_html=True
-)
-
-st.info(
-    "Não encontrou um número de PIS cadastrado? Não tem problema. "
-    "Faça um print da mensagem apresentada no Meu INSS e envie essa imagem "
-    "no Lugarh como comprovação."
-)
-
-st.subheader("Outras formas de comprovar o número do PIS")
+st.markdown("#### Onde encontrar o número do PIS?")
 
 st.write(
-    "Caso você já possua o número do PIS em outro documento, também poderá "
-    "utilizá-lo como comprovante."
+    "O número do PIS pode estar disponível em diferentes documentos "
+    "e aplicativos."
 )
 
 st.markdown("""
-São aceitos:
+Você pode procurá-lo em:
 
-- **Cartão Cidadão**, desde que o número do PIS esteja visível;
-- **Extrato CNIS**, no qual o número correspondente poderá aparecer identificado como **NIT**.
-
-Ambos podem ser utilizados como alternativa ao cartão do PIS.
+- **Cartão Cidadão**;
+- **Extrato do FGTS**;
+- **Aplicativo FGTS**;
+- **Aplicativo CAIXA Benefícios Sociais**;
+- **Extrato CNIS**.
 """)
 
-st.markdown(
-    '<div class="image-placeholder">'
-    '[IMAGEM 4: exemplo de onde localizar o número no Cartão Cidadão]'
-    '</div>',
-    unsafe_allow_html=True
+
+# PRIMEIRO EMPREGO / NÃO LOCALIZOU
+
+st.markdown("#### É seu primeiro emprego ou não encontrou o número?")
+
+st.write(
+    "Consulte o CNIS seguindo o passo a passo abaixo. Caso não exista "
+    "um número cadastrado, envie no Lugarh o **print da mensagem apresentada** "
+    "na consulta."
 )
 
-st.markdown(
-    '<div class="image-placeholder">'
-    '[IMAGEM 5: exemplo do Extrato CNIS indicando onde localizar o número NIT]'
-    '</div>',
-    unsafe_allow_html=True
+# CNIS
+
+st.markdown("#### Consultando pelo CNIS")
+
+st.write(
+    "Preparamos um passo a passo específico para ajudar você a consultar "
+    "e emitir o CNIS."
 )
 
-st.divider()
+st.page_link(
+    "pages/05_CNIS.py",
+    label="📄 Consultar passo a passo do CNIS"
+)
 
-st.info(
-    "Antes de enviar, confira se seu nome, CPF e o número do PIS/NIT, "
-    "quando existente, estão legíveis e se a imagem não está cortada."
+# CONFERÊNCIA DO FORMULÁRIO
+
+st.subheader("Confira também os dados preenchidos no Lugarh")
+
+st.write(
+    "Além de anexar o comprovante, você deverá preencher o campo "
+    "**Número do PIS** no formulário."
+)
+
+st.warning(
+    "Confira se o número digitado no Lugarh corresponde ao número apresentado "
+    "no comprovante. Se estiver utilizando o CNIS, utilize o número identificado "
+    "como **NIT**."
 )

@@ -16,7 +16,7 @@ st.markdown("""
 
 .lugarh-title {
     color: #000097;
-    font-size: 2.1rem;
+    font-size: 2.3rem;
     font-weight: 750;
     margin-bottom: .25rem;
 }
@@ -60,18 +60,19 @@ st.markdown(
     unsafe_allow_html=True
 )
 
+st.markdown("### O que conferir antes do envio:")
 
-# INTRODUÇÃO
-
-st.write(
-    "Você pode apresentar uma foto do **Cartão SUS físico** ou um print "
-    "da versão digital que mostre seu nome e o número do CNS."
-)
+st.markdown("""
+- A imagem deve mostrar o cartão **completo**, sem partes cortadas;
+- Seu **nome** deve estar legível;
+- O **Número do CNS** deve aparecer completo e legível;
+- Evite fotos com reflexos, sombras ou baixa resolução.
+""")
 
 
 # CARTÃO FÍSICO
 
-st.markdown("### Cartão SUS físico")
+st.markdown("#### Cartão SUS físico")
 
 st.write(
     "Se você possui o cartão físico, fotografe o documento de forma que "
@@ -80,7 +81,7 @@ st.write(
 
 st.image(
     "src/assets/tutoriais/exemplo_cartao_sus_frente_verso.png",
-    use_container_width=True
+    width=700
 )
 
 st.info(
@@ -91,33 +92,42 @@ st.info(
 
 # VERSÃO DIGITAL
 
-st.markdown("### Não possui o cartão físico?")
+st.markdown("#### Não possui o cartão físico?")
 
 st.write(
-    "Você também pode consultar as informações do Cartão SUS pela versão digital."
+    "Você também pode consultar seu Cartão Nacional de Saúde pelo "
+    "site ou aplicativo **Meu SUS Digital**."
 )
 
-with st.expander("📱 Ver como consultar pelo aplicativo"):
-    
-    st.markdown("""
-    1. Baixe o aplicativo oficial de saúde digital do Governo Federal.
-    2. Entre com sua conta **gov.br**.
-    3. Na tela inicial, acesse a área do seu cartão ou dos seus dados cadastrais.
-    4. Localize seu **nome completo** e o **número do CNS**.
-    5. Tire um print da tela para enviar no Lugarh.
-    """)
+with st.expander("📱 Ver como consultar pelo Meu SUS Digital"):
 
+    st.write(
+        "O caminho é o mesmo pelo site ou pelo aplicativo:"
+    )
+
+    st.markdown("""
+1. Acesse o **Meu SUS Digital** pelo site ou aplicativo.
+2. Entre com sua conta **gov.br**. """)
+    
     st.image(
         "src/assets/tutoriais/cartao_sus_app_01.png",
-        caption="Acesso ao Cartão SUS pelo aplicativo",
-        use_container_width=True
+        caption="Acesse o Meu SUS Digital",
+        width=350
     )
-
+    st.markdown("""
+3. Acesse **Perfil**.
+4. Selecione **Cartão Nacional de Saúde**.
+""")
     st.image(
-        "src/assets/tutoriais/cartao_sus_app_02.png",
-        caption="Tela com nome e número do CNS",
-        use_container_width=True
+    "src/assets/tutoriais/cartao_sus_app_02.png",
+    caption="Clique em Cartão Nacional de Saúde",
+    width=350
     )
+    st.markdown("""
+5. Localize seu **nome completo** e o **número do CNS**.
+6. Tire um print da tela para enviar no Lugarh.
+""")
+
 
     st.warning(
         "O print deve mostrar claramente seu nome e o número do CNS."
@@ -126,20 +136,14 @@ with st.expander("📱 Ver como consultar pelo aplicativo"):
 
 # CONFERÊNCIA DO FORMULÁRIO
 
-st.markdown("### Confira também os dados preenchidos no Lugarh")
+st.subheader("Confira também os dados preenchidos no Lugarh")
 
 st.write(
-    "Além de anexar a imagem do documento, você deverá informar "
-    "o número do seu CNS no formulário."
+    "Além de anexar a imagem do documento, você deverá informar o "
+    "**Número do CNS** no formulário."
 )
 
-st.markdown("""
-Confira:
-
-- **Número do CNS**.
-""")
-
 st.warning(
-    "O número preenchido no Lugarh deve corresponder ao número apresentado "
-    "no documento anexado. Revise a informação antes de finalizar o envio."
+    "Confira se o Número do CNS digitado no Lugarh é o mesmo apresentado "
+    "no documento anexado."
 )
