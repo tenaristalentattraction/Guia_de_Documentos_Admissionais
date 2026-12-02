@@ -220,6 +220,7 @@ documentos = {
     "Certificação ABENDI / FBTS": "pages/26_Certificação_Abendi_FBTS.py",
     "Currículo": "pages/27_Currículo.py",
     "Cursos Profissionalizantes": "pages/28_Cursos_Profissionalizantes.py",
+    "Uniforme": "pages/29_Uniforme.py",
 }
 
 documento_escolhido = st.selectbox(
