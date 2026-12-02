@@ -66,14 +66,6 @@ st.markdown(
     unsafe_allow_html=True
 )
 
-st.markdown(
-    '<div class="lugarh-subtitle">'
-    'Orientações para o envio do currículo'
-    '</div>',
-    unsafe_allow_html=True
-)
-
-
 # INTRODUÇÃO
 
 st.write(

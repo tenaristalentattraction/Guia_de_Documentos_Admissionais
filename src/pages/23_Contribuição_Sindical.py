@@ -12,7 +12,6 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 st.markdown('<div class="lugarh-title">Contribuição Sindical</div>', unsafe_allow_html=True)
-st.markdown('<div class="lugarh-subtitle">Orientações para comprovação do desconto</div>', unsafe_allow_html=True)
 
 st.write(
     "Se este documento for solicitado no seu processo, apresente um comprovante "

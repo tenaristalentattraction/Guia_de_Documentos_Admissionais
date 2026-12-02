@@ -53,13 +53,6 @@ st.markdown(
     unsafe_allow_html=True
 )
 
-st.markdown(
-    '<div class="lugarh-subtitle">'
-    'Orientações para o envio de certificações técnicas'
-    '</div>',
-    unsafe_allow_html=True
-)
-
 
 # INTRODUÇÃO
 

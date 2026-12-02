@@ -63,14 +63,6 @@ st.markdown(
     unsafe_allow_html=True
 )
 
-st.markdown(
-    '<div class="lugarh-subtitle">'
-    'Orientações para o envio da Carteira de Trabalho física'
-    '</div>',
-    unsafe_allow_html=True
-)
-
-
 # INTRODUÇÃO
 
 st.write(
