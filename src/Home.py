@@ -194,7 +194,7 @@ documentos = {
     "Carteira de Identidade": "pages/01_Carteira_de_Identidade.py",
     "Cartão SUS": "pages/02_Cartão_SUS.py",
     "Certidão de Nascimento": "pages/03_Certidão_de_Nascimento.py",
-    "Diploma ou Declaração de Matrícula": "pages/04_Diploma_ou_Declaração_de_Matrícula.py",
+    "Diploma ou Declaração de Matrícula": "pages/04_Diploma_ou_Comprovante_de_Matricula.py",
     "CNIS": "pages/05_CNIS.py",
     "CNH": "pages/06_CNH.py",
     "PIS": "pages/07_PIS.py",
