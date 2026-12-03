@@ -53,6 +53,7 @@ st.markdown(
     unsafe_allow_html=True
 )
 
+
 # INTRODUÇÃO
 
 st.write(
@@ -66,38 +67,25 @@ st.markdown("### O que conferir antes do envio:")
 
 st.markdown("""
 - Todos os dados devem estar **legíveis**;
-- As imagens não devem apresentar reflexos ou sombras;
+- Evite fotos com reflexos, sombras ou baixa resolução;
 - Nenhuma informação ou parte do documento deve estar cortada;
 - O número do documento deve aparecer completo, incluindo o dígito.
 """)
 
 
-# RG
+# EXEMPLOS DE DOCUMENTOS
 
-st.markdown("#### RG - Modelo tradicional")
+st.markdown("#### Exemplos de Carteira de Identidade")
 
 st.write(
-    "Se este for o seu modelo de documento, utilize como referência:"
+    "O formato do documento pode variar. Utilize os modelos abaixo como "
+    "referência para identificar a **frente e o verso** da sua Carteira de Identidade."
 )
 
 st.image(
-    "src/assets/tutoriais/exemplo_rg_frente_verso.png",
-    use_container_width=True
-)
-
-
-# CIN
-
-st.markdown("#### Carteira de Identidade Nacional (CIN)")
-
-st.write(
-    "Se você já possui a nova identidade, utilize este modelo como referência:"
-)
-
-st.image(
-    "src/assets/tutoriais/exemplo_cin_frente_verso.png",
-    use_container_width=True
-)
+        "src/assets/tutoriais/carteira_de_identidade.png",
+        use_container_width=True
+    )
 
 
 # CONFERÊNCIA DOS DADOS PREENCHIDOS
@@ -106,8 +94,8 @@ st.subheader("Confira também os dados preenchidos no Lugarh")
 
 st.write(
     "Além de anexar as imagens, alguns dados do documento precisam ser "
-    "preenchidos. Antes de finalizar, compare as informações "
-    "digitadas com as que aparecem na sua Carteira de Identidade."
+    "preenchidos. Antes de finalizar, compare as informações digitadas "
+    "com as que aparecem na sua Carteira de Identidade."
 )
 
 st.markdown("""
@@ -116,7 +104,7 @@ Confira:
 - **Número do documento com dígito**;
 - **Data de expedição**;
 - **Órgão emissor**;
-- **UF de emissão**;
+- **UF de emissão**.
 """)
 
 st.warning(

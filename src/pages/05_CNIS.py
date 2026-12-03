@@ -132,7 +132,14 @@ with st.expander("📱 Orientações para obter o CNIS"):
         use_container_width=True
     )
 
+    st.markdown("""
+**5.** Salve como imagem ou tire print e envie no Lugarh.
+""")
 
+    st.image(
+        "src/assets/tutoriais/cnis_com_vinculo.jpg",
+        use_container_width=True
+    )
 
 # SEM REGISTROS
 
@@ -143,6 +150,13 @@ st.write(
     "envie no Lugarh um **print da mensagem apresentada**."
 )
 
+col1, col2, col3 = st.columns([0.5, 4, 0.5])
+
+with col2:
+    st.image(
+        "src/assets/tutoriais/cnis_sem_vinculo.jpg",
+        use_container_width=True
+    )
 
 # PIS / NIT
 

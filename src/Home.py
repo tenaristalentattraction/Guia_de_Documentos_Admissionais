@@ -137,8 +137,7 @@ st.markdown(
     """
     Bem-vindo(a)!
 
-    Este portal reúne orientações para auxiliar no envio correto dos documentos
-    admissionais solicitados durante o seu processo de contratação.
+Este portal reúne orientações para auxiliar no envio correto dos documentos pessoais através do sistema Lugarh.
     """
 )
 
@@ -308,5 +307,5 @@ with st.expander("Não encontrei informações vinculadas ao meu CPF."):
 
 with st.expander("Estou com dúvidas sobre uma pendência específica."):
     st.write(
-        "Entre em contato com a nossa Equipe de Atração de Talentos via WhatsApp."
+        "Entre em contato através dos canais de comunicação da Equipe de Atração de Talentos."
     )
