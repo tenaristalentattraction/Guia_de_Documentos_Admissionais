@@ -72,7 +72,7 @@ st.markdown("""
 Informe sua numeração para:
 
 - **Camisa:** tamanhos numéricos, como **3, 4, 5...**;
-- **Calça:** numeração como **40, 41, 42...**;
+- **Calça:** numeração como **40, 42, 44...**;
 - **Bota:** informe a **numeração do calçado** que você utiliza.
 """)
 
